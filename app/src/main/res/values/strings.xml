@@ -1,0 +1,25 @@
+<resources>
+    <!-- App Title -->
+    <string name="app_name">CaseStudy1</string>
+    <string name="app_title">Hello World Layout Variations</string>
+
+    <!-- Section Titles -->
+    <string name="linear_layout_title">1. Linear Layout Example</string>
+    <string name="relative_layout_title">2. Relative Layout Example</string>
+    <string name="constraint_layout_title">3. Constraint Layout Example</string>
+
+    <!-- Original Texts -->
+    <string name="linear_hello_world">Hello World (Linear)</string>
+    <string name="relative_hello_world">Hello World (Relative)</string>
+    <string name="constraint_hello_world">Hello World (Constraint)</string>
+
+    <!-- Changed Texts -->
+    <string name="linear_changed_text">Text Changed! (Linear)</string>
+    <string name="relative_changed_text">Text Changed! (Relative)</string>
+    <string name="constraint_changed_text">Text Changed! (Constraint)</string>
+
+    <!-- Button Texts -->
+    <string name="linear_button_text">Change Linear Text</string>
+    <string name="relative_button_text">Change Relative Text</string>
+    <string name="constraint_button_text">Change Constraint Text</string>
+</resources>
